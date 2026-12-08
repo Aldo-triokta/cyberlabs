@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09070f">
+
+    <title>CyberLab — Cyber Security Laboratory</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar" id="sidebar">
+        <div class="brand">
+            <div class="brand-icon">C</div>
+            <div>
+                <h2>Cyber<span>Lab</span></h2>
+                <small>SECURITY LABORATORY</small>
+            </div>
+        </div>
+
+        <div class="nav-label">MAIN MENU</div>
+
+        <button class="nav-item active" data-page="dashboard">
+            <span>⌂</span> Dashboard
+        </button>
+
+        <button class="nav-item" data-page="tools">
+            <span>▦</span> Security Tools
+        </button>
+
+        <button class="nav-item" data-page="learning">
+            <span>◈</span> Learning Center
+        </button>
+
+        <div class="nav-label">TOOLS</div>
+
+        <button class="nav-item" data-tool="password">
+            <span>♙</span> Password Analyzer
+        </button>
+
+        <button class="nav-item" data-tool="hash">
+            <span>⌘</span> SHA-256 Generator
+        </button>
+
+        <button class="nav-item" data-tool="url">
+            <span>◎</span> URL Analyzer
+        </button>
+
+        <button class="nav-item" data-tool="quiz">
+            <span>◇</span> Phishing Quiz
+        </button>
+
+        <div class="sidebar-bottom">
+            <div class="online-dot"></div>
+            <span>Learning environment active</span>
+            <small>CyberLab v1.0.0</small>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div class="top-left">
+                <button class="menu-btn" id="menuBtn">☰</button>
+                <div class="breadcrumb">
+                    Workspace / <span id="breadcrumb">Dashboard</span>
+                </div>
+            </div>
+
+            <div class="top-right">
+                <div class="status">
+                    <span class="online-dot"></span>
+                    ONLINE
+                </div>
+
+                <div class="avatar">C</div>
+            </div>
+        </header>
+
+        <!-- DASHBOARD -->
+
+        <section class="page active" id="dashboardPage">
+
+            <div class="hero">
+                <div class="hero-content">
+                    <div class="eyebrow">
+                        <span>✦</span> CYBERSECURITY LEARNING ENVIRONMENT
+                    </div>
+
+                    <h1>
+                        Learn. Analyze.<br>
+                        <span>Protect.</span>
+                    </h1>
+
+                    <p>
+                        Explore cybersecurity tools, understand digital
+                        threats, and improve your security knowledge
+                        through an interactive laboratory.
+                    </p>
+
+                    <button class="primary-btn" data-goto="tools">
+                        Explore Laboratory <span>↗</span>
+                    </button>
+                </div>
+
+                <div class="hero-graphic">
+                    <div class="circle circle-one"></div>
+                    <div class="circle circle-two"></div>
+                    <div class="shield">⬡</div>
+                    <div class="graphic-label">SECURE SYSTEM</div>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Available Tools</span>
+                        <span class="stat-icon">⌘</span>
+                    </div>
+                    <h2>04</h2>
+                    <small>Interactive security tools</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Learning Modules</span>
+                        <span class="stat-icon">◈</span>
+                    </div>
+                    <h2>04</h2>
+                    <small>Cybersecurity topics</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Security Checklist</span>
+                        <span class="stat-icon">✓</span>
+                    </div>
+                    <h2 id="checkCount">00/06</h2>
+                    <small>Completed security tasks</small>
+                </div>
+            </div>
+
+            <div class="section-heading">
+                <div>
+                    <h2>Security Laboratory</h2>
+                    <p>Choose a tool to get started.</p>
+                </div>
+                <button class="text-btn" data-goto="tools">View all ↗</button>
+            </div>
+
+            <div class="tool-grid">
+
+                <article class="tool-card" data-open-tool="password">
+                    <div class="tool-icon purple">♙</div>
+                    <span class="tool-category">SECURITY</span>
+                    <h3>Password Analyzer</h3>
+                    <p>Evaluate password strength and identify weaknesses.</p>
+                    <div class="card-footer">Open tool <span>↗</span></div>
+                </article>
+
+                <article class="tool-card" data-open-tool="hash">
+                    <div class="tool-icon blue">⌘</div>
+                    <span class="tool-category">CRYPTOGRAPHY</span>
+                    <h3>SHA-256 Generator</h3>
+                    <p>Generate SHA-256 hashes from your text.</p>
+                    <div class="card-footer">Open tool <span>↗</span></div>
+                </article>
+
+                <article class="tool-card" data-open-tool="url">
+                    <div class="tool-icon pink">◎</div>
+                    <span class="tool-category">WEB SECURITY</span>
+                    <h3>URL Analyzer</h3>
+                    <p>Check URLs for common suspicious indicators.</p>
+                    <div class="card-footer">Open tool <span>↗</span></div>
+                </article>
+
+                <article class="tool-card" data-open-tool="quiz">
+                    <div class="tool-icon green">◇</div>
+                    <span class="tool-category">AWARENESS</span>
+                    <h3>Phishing Quiz</h3>
+                    <p>Test your ability to recognize phishing attempts.</p>
+                    <div class="card-footer">Open tool <span>↗</span></div>
+                </article>
+
+            </div>
+
+            <div class="section-heading checklist-heading">
+                <div>
+                    <h2>Security Checklist</h2>
+                    <p>Improve your everyday digital security.</p>
+                </div>
+                <span class="progress-label" id="progressLabel">0% Complete</span>
+            </div>
+
+            <div class="checklist-card" id="checklist"></div>
+
+        </section>
+
+        <!-- TOOLS PAGE -->
+
+        <section class="page" id="toolsPage">
+            <div class="page-heading">
+                <span class="eyebrow">CYBERLAB / TOOLS</span>
+                <h1>Security <span>Tools</span></h1>
+                <p>Practical tools for learning digital security.</p>
+            </div>
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input id="toolSearch" type="search"
+                    placeholder="Search security tools...">
+            </div>
+
+            <div class="tool-grid" id="allToolsGrid"></div>
+        </section>
+
+        <!-- LEARNING PAGE -->
+
+        <section class="page" id="learningPage">
+            <div class="page-heading">
+                <span class="eyebrow">CYBERLAB / KNOWLEDGE</span>
+                <h1>Learning <span>Center</span></h1>
+                <p>Understand the fundamentals of cybersecurity.</p>
+            </div>
+
+            <div class="learning-grid">
+                <article class="learning-card">
+                    <div class="learning-number">01</div>
+                    <div class="tool-icon purple">♙</div>
+                    <h3>Password Security</h3>
+                    <p>Learn why strong, unique passwords matter and how password managers help protect accounts.</p>
+                    <span>BEGINNER · 5 MIN</span>
+                </article>
+
+                <article class="learning-card">
+                    <div class="learning-number">02</div>
+                    <div class="tool-icon blue">⌘</div>
+                    <h3>Cryptography Basics</h3>
+                    <p>Understand hashing, encryption, and how digital information can be protected.</p>
+                    <span>BEGINNER · 8 MIN</span>
+                </article>
+
+                <article class="learning-card">
+                    <div class="learning-number">03</div>
+                    <div class="tool-icon pink">◎</div>
+                    <h3>Web Security</h3>
+                    <p>Discover HTTPS, suspicious links, domain names, and safe browsing habits.</p>
+                    <span>BEGINNER · 7 MIN</span>
+                </article>
+
+                <article class="learning-card">
+                    <div class="learning-number">04</div>
+                    <div class="tool-icon green">◇</div>
+                    <h3>Phishing Awareness</h3>
+                    <p>Recognize social engineering techniques and suspicious messages.</p>
+                    <span>BEGINNER · 6 MIN</span>
+                </article>
+            </div>
+
+            <div class="learning-note">
+                <span>ⓘ</span>
+                <div>
+                    <strong>Ethical Cybersecurity</strong>
+                    <p>Practice only on systems you own or have explicit permission to test.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOOL WORKSPACE -->
+
+        <section class="page" id="workspacePage">
+            <div class="workspace-header">
+                <button class="back-btn" id="backBtn">← Back to tools</button>
+                <span class="workspace-tag">CYBERLAB MODULE</span>
+            </div>
+
+            <div class="workspace-title">
+                <div class="tool-icon purple" id="workspaceIcon">⌘</div>
+                <div>
+                    <h1 id="workspaceName">Security Tool</h1>
+                    <p id="workspaceDesc">Tool description</p>
+                </div>
+            </div>
+
+            <div class="workspace-card" id="workspaceContent"></div>
+        </section>
+
+        <footer class="footer">
+            <span>© 2026 CyberLab. Educational purposes only.</span>
+            <span>Learn responsibly. Stay secure.</span>
+        </footer>
+
+    </main>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
